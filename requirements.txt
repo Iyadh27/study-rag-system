@@ -1,0 +1,27 @@
+# ── PDF parsing ───────────────────────────────────────────────────────────────
+pymupdf>=1.24.0          # fitz: text extraction with font metadata
+pdfplumber>=0.11.0       # table detection and extraction
+
+# ── Embeddings ─────────────────────────────────────────────────────────────────
+sentence-transformers>=3.0.0   # wraps HuggingFace models, handles batching
+# torch is listed separately below — install the right variant for your platform
+
+# ── Vector database ────────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4         # CPU-only FAISS (use on laptop)
+# On the VM: pip install faiss-gpu  (optional – index build is fast on CPU too)
+
+# ── Token counting ─────────────────────────────────────────────────────────────
+tiktoken>=0.7.0
+
+# ── LLM interface ──────────────────────────────────────────────────────────────
+ollama>=0.3.0
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+tqdm>=4.66.0
+rich>=13.0.0
+
+# ── PyTorch (CPU-only for laptop) ──────────────────────────────────────────────
+# Install with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# On the VM (CUDA 12.x already present) torch is already installed.

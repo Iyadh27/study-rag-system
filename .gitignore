@@ -1,0 +1,32 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── Raw PDFs (large; share via another channel or keep locally) ────────────────
+data/pdfs/*.pdf
+
+# ── HuggingFace model cache (large, downloaded automatically) ─────────────────
+.cache/
+models/
+~/.cache/huggingface/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# ────────────────────────────────────────────────────────────────────────────────
+# COMMIT these (the pre-built index, so your laptop never needs to re-embed):
+#   data/processed/manifest.json
+#   data/processed/all_chunks.json
+#   data/processed/all_embeddings.npy
+#   data/processed/*_chunks.json
+#   data/index/faiss.index
+#   data/index/metadata.json
+# ────────────────────────────────────────────────────────────────────────────────
